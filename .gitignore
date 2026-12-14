@@ -1,0 +1,8 @@
+venv/
+.venv/
+__pycache__/
+events/
+*.jpg
+sounds/*.wav
+
+
