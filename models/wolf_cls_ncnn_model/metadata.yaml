@@ -1,0 +1,21 @@
+description: Ultralytics YOLO11n-cls model trained on /kaggle/working/wolf_dataset
+author: Ultralytics
+date: "2026-12-14T15:36:56.942307+00:00"
+version: "8.4.238"
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 1
+task: classify
+head: Classify
+batch: 1
+imgsz:
+- 224
+- 224
+names:
+  0: not_wolf
+  1: wolf
+args:
+  quantize: null
+  embed: null
+channels: 3
+end2end: false

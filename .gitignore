@@ -1,8 +1,6 @@
 venv/
-.venv/
 __pycache__/
 events/
-*.jpg
-sounds/*.wav
-
-
+logs/
+audio_clips/
+yolo11n.pt
